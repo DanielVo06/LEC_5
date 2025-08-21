@@ -11,9 +11,9 @@ public class Xucxac {
             dice1 = rand.nextInt(6) + 1;
             dice2 = rand.nextInt(6) + 1;
             count++;
-            System.out.println("Lần " + count + ": " + dice1 + " và " + dice2);
+            System.out.println("Lan " + count + ": " + dice1 + " va " + dice2);
         } while (dice1 != dice2);
 
-        System.out.println("Bạn đã đổ được đôi sau " + count + " lần!");
+        System.out.println("Ban đa đo đuoc đoi sau " + count + " lan!");
     }
 }

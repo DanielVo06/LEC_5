@@ -6,7 +6,7 @@ public class Tinhtrungbinh {
         Scanner scanner = new Scanner(System.in);
         int count = 0, sum = 0, number;
 
-        System.out.println("Nhập số (nhập 0 để dừng):");
+        System.out.println("Nhap so (nhap 0 đe dung):");
         while (true) {
             number = scanner.nextInt();
             if (number == 0) break;
@@ -16,9 +16,9 @@ public class Tinhtrungbinh {
 
         if (count > 0) {
             double avg = (double) sum / count;
-            System.out.println("Giá trị trung bình là: " + avg);
+            System.out.println("Gia tri trung binh là: " + avg);
         } else {
-            System.out.println("Không có số nào để tính trung bình.");
+            System.out.println("Khong co so nao đe tinh trung binh.");
         }
         scanner.close();
     }

@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class Vetamgiaccan {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.print("Nhập chiều cao h: ");
+        System.out.print("Nhap chieu cao h: ");
         int h = scanner.nextInt();
 
         for (int i = 1; i <= h; i++) {
